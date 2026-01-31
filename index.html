@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sandroxx Real Estate</title>
+<style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f7f7f7; }
+    header { background: #0d3b66; color: white; padding: 20px 0; text-align: center; }
+    header h1 { margin: 0; font-size: 30px; }
+    nav { background: #022f40; text-align: center; padding: 12px 0; }
+    nav a { color: white; margin: 0 14px; text-decoration: none; font-size: 17px; }
+    nav a:hover { text-decoration: underline; }
+    section { padding: 30px 15px; }
+    .section-title { text-align: center; font-size: 26px; margin-bottom: 20px; color: #022f40; }
+    .properties-container { display: flex; flex-wrap: wrap; gap: 18px; justify-content: center; }
+    .property-card { background: white; width: 300px; border: 1px solid #ddd; border-radius: 6px; overflow: hidden; }
+    .property-card img { width: 100%; height: 180px; object-fit: cover; }
+    .property-card .info { padding: 14px; }
+    .property-card h4 { margin: 10px 0; font-size: 19px; color: #022f40; }
+    .property-card p { font-size: 15px; margin: 5px 0; color: #555; }
+    .btn { display: inline-block; background: #0d3b66; color: white; padding: 8px 18px; text-decoration: none; border-radius: 4px; margin-top: 8px; }
+    .btn:hover { background: #022f40; }
+    form { max-width: 520px; margin: auto; background: white; padding: 22px; border-radius: 8px; border: 1px solid #ccc; }
+    form input, form textarea { width: 100%; padding: 10px; margin: 8px 0; border: 1px solid #aaa; border-radius: 4px; }
+    form button { background: #0d3b66; color: white; padding: 11px 22px; border: none; border-radius: 4px; cursor: pointer; }
+    form button:hover { background: #022f40; }
+    footer { text-align: center; padding: 14px 0; background: #022f40; color: white; font-size: 14px; }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Sandroxx Real Estate</h1>
+    <p>Your Trusted Partner in Property & Investment</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#properties">Properties</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <div class="section-title">Welcome to Sandroxx Real Estate</div>
+    <p style="text-align:center;">We deliver top property deals and trusted real estate services with transparency and excellence.</p>
+</section>
+
+<section id="about">
+    <div class="section-title">About Us</div>
+    <p style="max-width:820px; margin:auto; text-align:center; font-size:16px;">
+        Sandroxx Real Estate is your local property partner specializing in residential, commercial, and investment properties. 
+        We help clients find perfect deals with expert guidance and full support through every step of the property journey.
+    </p>
+</section>
+
+<section id="properties">
+    <div class="section-title">Featured Properties</div>
+    <div class="properties-container">
+        <div class="property-card">
+            <img src="https://via.placeholder.com/300x180" alt="Plot on Saoner Road">
+            <div class="info">
+                <h4>Plot on Saoner Road</h4>
+                <p>Area: 1200 sq. ft | Price: ₹28 Lakhs</p>
+                <a href="#" class="btn">View Details</a>
+            </div>
+        </div>
+        <div class="property-card">
+            <img src="https://via.placeholder.com/300x180" alt="Commercial Space">
+            <div class="info">
+                <h4>Commercial Space – City Center</h4>
+                <p>Area: 1600 sq. ft | Price: ₹80 Lakhs</p>
+                <a href="#" class="btn">View Details</a>
+            </div>
+        </div>
+        <div class="property-card">
+            <img src="https://via.placeholder.com/300x180" alt="Luxury Flats">
+            <div class="info">
+                <h4>Luxury 3 BHK Flats</h4>
+                <p>From ₹90 Lakhs | Prime Location</p>
+                <a href="#" class="btn">View Details</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="services">
+    <div class="section-title">Our Services</div>
+    <ul style="max-width:740px; margin:auto; list-style:none; padding:0; font-size:16px;">
+        <li>✔️ Buy/Sell Properties</li>
+        <li>✔️ Rental & Leasing Assistance</li>
+        <li>✔️ Investment Guidance</li>
+        <li>✔️ Legal & Documentation Support</li>
+        <li>✔️ Channel Partner Opportunities</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <div class="section-title">Contact Us</div>
+    <form action="mailto:info@sandroxxrealestate.in" method="post" enctype="text/plain">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Your Message / Inquiry" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    &copy; 2026 Sandroxx Real Estate • All Rights Reserved<br>
+    📞 +91 12345 67890 • ✉️ info@sandroxxrealestate.in
+</footer>
+
+</body>
+</html>
